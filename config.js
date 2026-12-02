@@ -80,13 +80,49 @@ const PORTFOLIO = {
   // --- Project Items ---
   projects: [
     {
+      id: "proj11",
+      title: "Right Angle Gearbox Design",
+      category: "Course Project",
+      photo: "assets/Gearbox.png",
+      summary: "A fully 3D printed 3:1 reduction gearbox modelled in SolidWorks.",
+      details: `For my final dissection project as a part of MIE243 - Mechanical Engineering Design course, our team of four designed and 3D-printed a right-angle gearbox with a 3:1 speed reduction and 20 mm vertical offset. 
+      I designed and modeled the gearbox and housing in SolidWorks, applying DFA principles to allow for intuitive assembly by a TA unfamiliar with the design in under 2 minutes, well below the 10 minute goal. The design
+      also had to allow for 3D printing under 6 hours for all components, making DFM an important factor as well. We iterated upon the design to meet this constraint by splitting the casing into 2 pieces and adding pockets to the largest spur gear.
+      When tested by the TA, the gearbox exhibited the correct gear ratio and succesfully transmitted the input of a standard hand drill at full speed for over 2 minutes without any component damage, surpassing the 30s goal.`,
+      link: "",
+      tags: ["3D Printing", "Solidworks", "Gearbox Design"],
+    {
+      id: "proj10",
+      title: "Electric Screwdriver",
+      category: "Course Project",
+      photo: "assets/Screwdriver.png",
+      summary: "Designed a locking button mechanism for an electric screwdriver in SolidWorks.",
+      details: `For my fourth dissection project as a part of MIE243 - Mechanical Engineering Design course, we were instructed with modelling the 2 stage planetary gear train from
+      an electric screwdriver, then modifying the components as needed and designed a mechanism to lock rotation of the output shaft. 
+      As a part of a team of 4 I took precise measurements of gears and the casing using calipers and designed the locking button mechanism. I added this mechanism to the assembly and modified the 
+      housing and shaft as needed. My solution was a button held up in idle use by a spring that when pressed down, locked the shafts movement by pressing into one of four slots added on the output shaft.`,
+      link: "",
+      tags: ["Solidworks", "Engineering Design", "Calipers", "Design Iteration"],
+    {
+      id: "proj9",
+      title: "Can Opener Geartrain",
+      category: "Course Project",
+      photo: "assets/CanOpener.png",
+      summary: "A right angled gear train with 3 gears and 1 worm gear modelled in SolidWorks.",
+      details: `For my third dissection project as a part of MIE243 - Mechanical Engineering Design course, I modelled the gear train from a can opener mechanism in Solidworks.
+      As a part of a team of 4 I took precise measurements of gears using calipers, modelled the gears using the Solidworks gear toolbox and created the assembly, leveraging gear mates to create a 
+      20:1 gear reduction.`,
+      link: "",
+      tags: ["Solidworks", "Calipers", "Gears"],
+    },
+    {
       id: "proj0",
       title: "Jigsaw Mechanism Assembly",
       category: "Course Project",
       photo: "assets/Jigsaw.png",
       summary: "A scotch-yoke mechanism used in jigsaws modelled in SolidWorks.",
       details: `For my second dissection project as a part of MIE243 - Mechanical Engineering Design course, I modelled the scotch-yoke mechanism from a jigsaw in SolidWorks.
-      As a part of a team of 4 I took precise measurements of components using calipers and created the assembly, leveraging mates to create maintain kinematic accuracy.`,
+      As a part of a team of 4 I took precise measurements of components using calipers and created the assembly, leveraging mates to maintain kinematic accuracy.`,
       link: "",
       tags: ["Solidworks", "Calipers", "Assembly"],
     },
