@@ -91,6 +91,7 @@ const PORTFOLIO = {
       When tested by the TA, the gearbox exhibited the correct gear ratio and succesfully transmitted the input of a standard hand drill at full speed for over 2 minutes without any component damage, surpassing the 30s goal.`,
       link: "",
       tags: ["3D Printing", "Solidworks", "Gearbox Design"],
+    },
     {
       id: "proj10",
       title: "Electric Screwdriver",
@@ -103,6 +104,7 @@ const PORTFOLIO = {
       housing and shaft as needed. My solution was a button held up in idle use by a spring that when pressed down, locked the shafts movement by pressing into one of four slots added on the output shaft.`,
       link: "",
       tags: ["Solidworks", "Engineering Design", "Calipers", "Design Iteration"],
+    },
     {
       id: "proj9",
       title: "Can Opener Geartrain",
@@ -137,7 +139,7 @@ const PORTFOLIO = {
       of the engine, passing the course and creating a fully functional, air powered engine.`,
       link: "",
       tags: ["Machining", "Engineering Applications", "Workshop"],
-    },
+     },
      {
       id: "proj2",
       title: "Volleyball Setting Machine",
